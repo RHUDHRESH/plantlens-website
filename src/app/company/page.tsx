@@ -6,29 +6,29 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "About PlantLens",
   description:
-    "PlantLens Technologies Private Limited develops embedded electronics and engineering intelligence for equipment makers and research teams.",
+    "PlantLens develops embedded electronics and engineering intelligence for equipment makers and research teams.",
 };
 
 const PRINCIPLES = [
   {
     num: "01",
-    title: "Fabless design ownership",
-    copy: "PlantLens develops electronics architecture, released BOMs, firmware and production test fixtures, partnering with qualified contract manufacturers for production runs.",
+    title: "Define the question",
+    copy: "Start with an observation, such as a rise in motor temperature. Identify the operating conditions that could explain it.",
   },
   {
     num: "02",
-    title: "Qualification before scale",
-    copy: "Every OEM engagement progresses through defined requirements, paid evaluation, first-article qualification and traceable change control before repeat lots.",
+    title: "Choose the measurements",
+    copy: "Decide which signals to record together, how often to sample them and which units to use.",
   },
   {
     num: "03",
-    title: "Data & provenance discipline",
-    copy: "We separate simulated outputs, recorded datasets and physical bench measurements—always stating uncertainty, baselines and operating boundaries.",
+    title: "Check the model",
+    copy: "Compare model outputs with measurements from a separate run. Record where they differ and under what conditions.",
   },
   {
     num: "04",
-    title: "Local safety authority",
-    copy: "Qualified local controls, hardware interlocks and human engineering review remain in charge across industrial diagnostics and battery testing.",
+    title: "State the limits",
+    copy: "Identify which conclusions the measurements support and what another test would need to establish.",
   },
 ];
 
@@ -46,12 +46,11 @@ export default function CompanyPage() {
             <div className="col-7">
               <p className="eyebrow">About PlantLens</p>
               <h1 id="company-hero-heading" className="display-page">
-                The physical world. Intelligently engineered.
+                Engineering grounded in measurement.
               </h1>
               <p className="lead" style={{ marginTop: "22px", maxWidth: "620px" }}>
-                {SITE_META.companyLegal} is building embedded electronics and
-                engineering intelligence for equipment makers and research
-                teams.
+                PlantLens is an engineering startup developing digital twins
+                and embedded electronics for equipment makers and research teams.
               </p>
             </div>
             <div className="col-5">
@@ -61,19 +60,19 @@ export default function CompanyPage() {
                   <span>{SITE_META.signature}</span>
                 </div>
                 <div className="hero-spec-row">
-                  <span className="hero-spec-key">Legal Entity</span>
-                  <span className="hero-spec-val">{SITE_META.companyLegal}</span>
+                  <span className="hero-spec-key">Supported by</span>
+                  <span className="hero-spec-val">SPARK Incubation Centre</span>
                 </div>
                 <div className="hero-spec-row">
-                  <span className="hero-spec-key">Operating Model</span>
+                  <span className="hero-spec-key">Working system</span>
                   <span className="hero-spec-val">
-                    Fabless embedded electronics design, firmware ownership and partner contract manufacturing.
+                    Motor digital twin
                   </span>
                 </div>
                 <div className="hero-spec-row">
-                  <span className="hero-spec-key">Core Focus</span>
+                  <span className="hero-spec-key">Development areas</span>
                   <span className="hero-spec-val">
-                    OEM controllers, read-only industrial diagnostics and Battery Twin X modelling &amp; lab validation.
+                    Embedded electronics, industrial diagnostics and battery modelling
                   </span>
                 </div>
               </aside>
@@ -89,30 +88,23 @@ export default function CompanyPage() {
               <div className="col-5">
                 <p className="eyebrow">Our approach</p>
                 <h2 id="company-approach" className="section-heading">
-                  Better physical systems begin with better evidence.
+                  What can a motor tell us?
                 </h2>
               </div>
               <div className="col-7">
                 <div className="reading" style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
                   <p className="body-copy">
-                    Our approach is straightforward: define the application and
-                    its real operating constraints, develop reusable embedded
-                    and analytical technology, validate the result against
-                    measurable acceptance criteria and qualify integration with
-                    the appropriate manufacturing or laboratory partner.
+                    When a motor warms up, what else changed? Comparing motor
+                    speed, current and vibration over the same period gives an
+                    engineer a starting point for investigating the change.
                   </p>
                   <p className="body-copy">
-                    Across embedded OEM controllers, read-only industrial
-                    intelligence and Battery Twin X, we focus on equipment
-                    makers, engineering leads, maintenance teams and university
-                    laboratories who value traceable evidence over marketing
-                    promises.
+                    We have a working motor digital twin and access to shared
+                    laboratory equipment for electronics testing, PCB assembly
+                    and surface-mount prototyping.
                   </p>
                   <p className="body-copy">
-                    PlantLens is an independent engineering company focused on
-                    fabless embedded electronics and physical-system
-                    intelligence. We publish technical details only where scoped
-                    and verified.
+                    <Link href="/products/industrial-intelligence">Explore the motor demonstration →</Link>
                   </p>
                 </div>
               </div>
@@ -131,7 +123,7 @@ export default function CompanyPage() {
               <div className="section-head-title">
                 <p className="eyebrow">Operating principles</p>
                 <h2 id="company-principles" className="section-heading">
-                  Built for qualification, not shortcuts.
+                  How to evaluate a motor model
                 </h2>
               </div>
               <div className="section-head-copy">
@@ -165,7 +157,7 @@ export default function CompanyPage() {
               <div className="section-head-title">
                 <p className="eyebrow">Engagement model</p>
                 <h2 id="company-process" className="section-heading">
-                  Three gates from first discussion to integration.
+                  How an evaluation works
                 </h2>
               </div>
             </div>

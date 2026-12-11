@@ -1,6 +1,6 @@
 # PlantLens Website
 
-Official Next.js website for **PlantLens Technologies Private Limited** — embedded electronics, industrial intelligence, and Battery Twin X electrothermal engineering.
+Official Next.js website for **PlantLens** — embedded electronics, industrial intelligence, and Battery Twin X electrothermal engineering.
 
 ## Stack
 

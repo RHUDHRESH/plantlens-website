@@ -5,7 +5,7 @@ import { ContactForm } from "@/components/ContactForm";
 export const metadata: Metadata = {
   title: "Contact — Discuss Your Application",
   description:
-    "Share your engineering application, operating conditions and objectives with PlantLens Technologies Private Limited.",
+    "Share your engineering application, operating conditions and objectives with PlantLens.",
 };
 
 interface ContactPageProps {
@@ -31,9 +31,9 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
                 Tell us what you&rsquo;re building.
               </h1>
               <p className="lead" style={{ marginTop: "22px", maxWidth: "600px" }}>
-                Share the application and the engineering problem you want to
-                solve. We will review the scope and identify an appropriate next
-                step.
+                For a motor demonstration, select Industrial Intelligence
+                and tell us which signals you want to see. For other enquiries,
+                describe the equipment and the question you want to answer.
               </p>
             </div>
             <div className="col-5">
@@ -57,7 +57,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
                 <div className="hero-spec-row">
                   <span className="hero-spec-key">03 / Confidentiality</span>
                   <span className="hero-spec-val">
-                    Initial intake is non-confidential; mutual NDA available prior to schematics or datasets.
+                    Keep the first message non-confidential. Discuss confidentiality terms before sharing technical files.
                   </span>
                 </div>
               </aside>

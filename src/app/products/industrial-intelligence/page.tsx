@@ -74,23 +74,24 @@ export default function IndustrialIntelligencePage() {
             <div className="col-6">
               <div style={{ marginBottom: "18px" }}>
                 <span className="status-tag">
-                  In development · Non-invasive diagnostics
+                  Motor demonstration · Industrial diagnostics
                 </span>
               </div>
               <p className="eyebrow">Industrial intelligence</p>
               <h1 id="industrial-hero-heading" className="display-page">
-                See what your machines are telling you.
+                A working motor digital twin.
               </h1>
               <p className="lead" style={{ marginTop: "20px" }}>
-                Capture machine operating evidence and investigate events with
-                greater clarity.
+                Our demonstration uses a three-phase motor and a variable
+                frequency drive. Ask to see how speed, current, voltage,
+                temperature and vibration relate during a run.
               </p>
               <div className="btn-row" style={{ marginTop: "30px" }}>
                 <Link
                   href="/contact?interest=industrial-intelligence"
                   className="btn btn-primary"
                 >
-                  Discuss your equipment
+                  Request a motor demo
                 </Link>
               </div>
             </div>
@@ -113,7 +114,7 @@ export default function IndustrialIntelligencePage() {
               <div className="section-head-title">
                 <p className="eyebrow">Why evidence matters</p>
                 <h2 id="ind-problem" className="section-heading">
-                  Move past incomplete fault histories.
+                  What changes when motor speed changes?
                 </h2>
               </div>
               <div className="section-head-copy">

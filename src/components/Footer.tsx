@@ -36,7 +36,7 @@ export function Footer() {
                 lineHeight: 1.6,
               }}
             >
-              {SITE_META.companyLegal} develops embedded electronics, industrial
+              {SITE_META.brandName} develops embedded electronics, industrial
               intelligence and battery engineering technologies for equipment
               makers and research teams.
             </p>
@@ -82,7 +82,7 @@ export function Footer() {
 
         <div className="footer-bottom">
           <p style={{ margin: 0 }}>
-            &copy; {new Date().getFullYear()} {SITE_META.companyLegal}. All
+            &copy; {new Date().getFullYear()} {SITE_META.brandName}. All
             rights reserved.
           </p>
           <p style={{ margin: 0, maxWidth: "620px" }}>

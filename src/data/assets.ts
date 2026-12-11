@@ -33,7 +33,7 @@ export const BRAND_LOGO = {
   url: "/brand/plantlens-logo.webp",
   width: 1255,
   height: 370,
-  alt: "PlantLens Technologies Private Limited",
+  alt: "PlantLens",
 } as const;
 
 export const SITE_ASSETS: Record<AssetId, SiteAsset> = {

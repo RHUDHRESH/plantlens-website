@@ -311,7 +311,7 @@ export function ContactForm({ initialInterest }: ContactFormProps) {
               }
             />
             <span>
-              I acknowledge that PlantLens Technologies Private Limited will use
+              I acknowledge that PlantLens will use
               the details submitted here solely to review my technical enquiry
               and follow up regarding a scoped evaluation.
             </span>

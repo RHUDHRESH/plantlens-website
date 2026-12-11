@@ -53,7 +53,7 @@ const EVIDENCE_PILLARS = [
   {
     num: "01",
     title: "Design ownership",
-    copy: "PlantLens owns the electronics design, released BOM, firmware and test requirements, working with qualified contract partners for manufacture.",
+    copy: "Define the design files, firmware, test requirements and ownership terms for each project before development begins.",
   },
   {
     num: "02",
@@ -97,20 +97,20 @@ export default function HomePage() {
 
         <div className="container">
           <div className="hero-content">
-            <p className="eyebrow">Engineering the physical world</p>
+            <p className="eyebrow">PlantLens · Industrial engineering</p>
             <h1 id="home-hero-heading" className="display-hero">
-              Build better.
+              One motor.
               <br />
-              Engineer with confidence.
+              Five signals.
             </h1>
             <p className="lead">
-              Embedded electronics, industrial intelligence and battery
-              engineering technologies for equipment makers and engineering
-              teams.
+              See how speed, vibration, temperature, current and voltage
+              fit together in our motor digital twin. We also develop
+              embedded electronics and study battery behaviour.
             </p>
             <div className="btn-row">
-              <Link href="/contact" className="btn btn-primary">
-                Discuss your application
+              <Link href="/products/industrial-intelligence" className="btn btn-primary">
+                Explore the motor twin
               </Link>
               <Link href="/products" className="btn btn-secondary">
                 Explore products
@@ -134,7 +134,7 @@ export default function HomePage() {
             </Link>
             <Link href="/products/industrial-intelligence" className="spec-strip-item">
               <span className="spec-strip-code">02 / INDUSTRIAL</span>
-              <span className="spec-strip-val">Read-Only Diagnostics Boundary</span>
+              <span className="spec-strip-val">Working motor digital twin</span>
             </Link>
             <Link href="/products/battery-twin#validation" className="spec-strip-item">
               <span className="spec-strip-code">03 / BATTERY TWIN X</span>

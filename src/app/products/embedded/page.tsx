@@ -60,7 +60,7 @@ const PLAN_STEPS = [
     step: "03",
     title: "First article & production readiness",
     description:
-      "Qualify the first-article assembly, validate end-of-line test coverage and transition to repeat production lots via qualified contract partners.",
+      "Qualify the first-article assembly, validate end-of-line test coverage and review readiness for repeat production with the selected manufacturer.",
   },
 ];
 
@@ -143,11 +143,9 @@ export default function EmbeddedOemPage() {
                   engineering teams.
                 </p>
                 <p className="body-copy" style={{ marginTop: "16px" }}>
-                  PlantLens operates as a fabless embedded electronics OEM: we
-                  develop the circuit design, released BOM, firmware and
-                  production test requirements; qualified contract partners
-                  manufacture; and your equipment team qualifies final system
-                  integration.
+                  Our focus is circuit design, component selection, firmware
+                  and test planning. Before production, agree on a manufacturer,
+                  the acceptance tests and who will qualify the finished assembly.
                 </p>
                 <div className="callout" style={{ marginTop: "28px" }}>
                   <p className="callout-title">First scoped application</p>

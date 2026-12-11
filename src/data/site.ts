@@ -1,12 +1,11 @@
 import type { AssetId } from "./assets";
 
 export const SITE_META = {
-  companyLegal: "PlantLens Technologies Private Limited",
   brandName: "PlantLens",
   signature: "See what others miss.",
   defaultTitle: "PlantLens — Embedded Electronics, Industrial Intelligence & Battery Engineering",
   defaultDescription:
-    "PlantLens Technologies Private Limited develops embedded electronics, industrial intelligence and battery engineering technologies for equipment makers and engineering teams.",
+    "PlantLens develops embedded electronics, industrial intelligence and battery engineering technologies for equipment makers and engineering teams.",
 } as const;
 
 export interface ProductSummary {
@@ -32,7 +31,7 @@ export const PRODUCTS: ProductSummary[] = [
     summary:
       "Application-specific controllers, sensing electronics, embedded firmware and end-of-line validation workflows designed for equipment integration.",
     ctaLabel: "Explore embedded systems",
-    status: "In development · First design-in scoped",
+    status: "Embedded design enquiries",
     assetId: "07-embedded-hero",
     interestKey: "embedded-oem",
   },
@@ -45,7 +44,7 @@ export const PRODUCTS: ProductSummary[] = [
     summary:
       "Read-only operational evidence, timestamped event history and structured diagnostics to investigate equipment behaviour and support maintenance decisions.",
     ctaLabel: "Explore industrial intelligence",
-    status: "In development · Scoped evaluation",
+    status: "Working motor demonstration",
     assetId: "03-industrial-diagnostics",
     interestKey: "industrial-intelligence",
   },
@@ -56,9 +55,9 @@ export const PRODUCTS: ProductSummary[] = [
     name: "Battery Twin X",
     tagline: "Understand your battery. Engineer with evidence.",
     summary:
-      "Recorded-data electrothermal modelling workbench paired with a planned supervised physical validation bench and bounded engineering workflows.",
+      "Explore how electrical and thermal models could be compared with recorded battery measurements.",
     ctaLabel: "Explore Battery Twin X",
-    status: "Workbench foundation · Bench in development",
+    status: "Battery modelling and research",
     assetId: "04-battery-twin-hero",
     interestKey: "battery-twin-software",
   },
@@ -116,7 +115,7 @@ export const TECHNOLOGY_PROGRAMS: TechnologyProgram[] = [
       "Transformer monitoring, auxiliary electronics and partner-built magnetic components scoped to specific equipment applications.",
     scopePoints: [
       "Transformer monitoring and auxiliary control electronics, including cooling control subject to qualification.",
-      "Application-specific low-power magnetic components developed with qualified manufacturing partners.",
+      "Design considerations for application-specific low-power magnetic components.",
       "Integration with read-only instrumentation and traceable acceptance testing.",
     ],
     boundaries: [
